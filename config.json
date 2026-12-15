@@ -1,0 +1,12 @@
+{
+  "tutor": {
+    "mode": "free",
+    "server_url": "",
+    "allow_own_key": true,
+    "free_messages_per_month": 0,
+    "subscribe_url": "",
+    "price": "",
+    "message": ""
+  },
+  "announcement": ""
+}
