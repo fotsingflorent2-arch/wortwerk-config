@@ -8,5 +8,11 @@
     "price": "",
     "message": ""
   },
-  "announcement": ""
+  "announcement": "",
+  "account": {
+    "login": "required",
+    "google_client_id": "823637377635-fo7r3bgg2osjr49f66ak6oikg7p7cpdl.apps.googleusercontent.com",
+    "firebase_api_key": "AIzaSyDNOqKhszqALmXtSRraiR36zN_A5zmiryA",
+    "message": ""
+  }
 }
